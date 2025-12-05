@@ -1,0 +1,62 @@
+// SignupStyles.js
+export const styles = {
+  container: {
+    height: "100vh",
+    display: "flex",
+    flexDirection: "column",
+    alignItems: "center",
+    justifyContent: "center",
+    fontFamily: "'Poppins', sans-serif",
+    background: "linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%)",
+    padding: "20px",
+  },
+  card: {
+    width: "350px",
+    display: "flex",
+    flexDirection: "column",
+    gap: "15px",
+    padding: "30px",
+    borderRadius: "15px",
+    boxShadow: "0 10px 25px rgba(0,0,0,0.15)",
+    backgroundColor: "rgba(255, 255, 255, 0.95)",
+    transition: "all 0.3s ease",
+  },
+  input: {
+    padding: "12px 15px",
+    borderRadius: "8px",
+    border: "1px solid #ccc",
+    fontSize: "14px",
+    outline: "none",
+    transition: "all 0.3s ease",
+  },
+  inputFocus: {
+    borderColor: "#007bff",
+    boxShadow: "0 0 8px rgba(0,123,255,0.3)",
+  },
+  button: {
+    padding: "12px",
+    backgroundColor: "#007bff",
+    color: "#fff",
+    border: "none",
+    borderRadius: "8px",
+    cursor: "pointer",
+    fontWeight: "600",
+    fontSize: "15px",
+    transition: "all 0.3s ease",
+  },
+  buttonHover: {
+    backgroundColor: "#0056b3",
+    transform: "translateY(-2px)",
+    boxShadow: "0 4px 15px rgba(0,0,0,0.2)",
+  },
+  successMsg: {
+    textAlign: "center",
+    color: "#28a745",
+    fontWeight: "600",
+  },
+  infoText: {
+    fontSize: "14px",
+    color: "#555",
+    textAlign: "center",
+  },
+};
